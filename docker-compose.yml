@@ -1,7 +1,7 @@
 services:
 
   kafka-ui:
-    image: provectuslabs/kafka-ui:latest
+    image: provectuslabs/kafka-ui:v0.7.2@sha256:8f2ff02d64b0a7a2b71b6b3b3148b85f66d00ec20ad40c30bdcd415d46d31818
     container_name: pinstack-kafka-ui
     ports:
       - "9091:8080"
@@ -16,7 +16,7 @@ services:
       - pinstack
 
   pgadmin:
-    image: dpage/pgadmin4:latest
+    image: dpage/pgadmin4:9.19@sha256:3591b3d02910dcd817dec6fcaa681c278ba6966945283dd0ea0042731c330c83
     container_name: pinstack-pgadmin
     environment:
       PGADMIN_DEFAULT_EMAIL: admin@admin.com
